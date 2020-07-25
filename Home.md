@@ -4,6 +4,7 @@
   - https://www.instagram.com/p/CDCoOVVnqb_/
   - https://www.instagram.com/p/CCv6PujpIjh/
   - V2? https://www.instagram.com/p/CBb9QrZHkHf/
+  - https://www.instagram.com/p/CBWiLeRnXa6/
 * Aluminum neck reverse Jazzmaster
   - https://www.instagram.com/p/CC3qcy_Hgmd/
 * Headless guitar. Active 2020.
