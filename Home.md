@@ -18,6 +18,8 @@
   - https://www.instagram.com/p/CCUVOVanzjk/
 * Obstructures aluminum guitar
   - https://www.instagram.com/p/CCUVOVanzjk/
+* Lapsteel (?)
+  - https://www.instagram.com/p/CA6d3zHng9n/
 
 ## Retired guitars:
 
